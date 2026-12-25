@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">COLLEGE 26</string>
+    <string name="group">26ОСТ05</string>
+    <string name="today">Сегодня</string>
+    <string name="no_lessons">Занятий нет</string>
+    <string name="break">Перемена</string>
+    <string name="lesson">Пара</string>
+    <string name="classroom">Кабинет</string>
+    <string name="classroom_unspecified">Не указан</string>
+    <string name="remaining_minutes_format">%02d:%02d</string>
+    <string name="progress_percent">%d%%</string>
+    <string name="settings">Настройки</string>
+    <string name="about">О приложении</string>
+    <string name="schedule">Расписание</string>
+    <string name="home">Главная</string>
+    <string name="notifications">Уведомления</string>
+    <string name="widget">Виджет</string>
+    <string name="version">Версия 1.0.0</string>
+</resources>
